@@ -1,0 +1,7 @@
+road_id,road_name,division,road_type,length_km,DCSR,VER,SDOF,CBS,TRBD,URAR,SRD,RFD,performance_score,condition,date_assessed,assessed_by
+RD0001,mlali,Mlali,Paved,5.0,,,,,,,,,50.0,Good,2026-06-23,
+RD0002,mlali,Mlali,Paved,5.0,,,,,,,,,50.0,Good,2026-06-23,
+RD0003,mlali,Mlali,Paved,5.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,50.0,Fair,2026-06-23,
+RD0004,mlali,Mlali,Paved,5.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,50.0,Fair,2026-06-23,
+RD0005,morogoro mikumi,Mlali,Paved,10.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,46.0,Poor,2026-06-23,magogo
+RD0006,Unnamed-RD0006,,,,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,46.0,Poor,2026-06-23,
